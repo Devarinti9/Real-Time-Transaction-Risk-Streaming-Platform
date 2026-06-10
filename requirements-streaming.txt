@@ -1,0 +1,4 @@
+-r requirements.txt
+aiokafka==0.12.0
+redis==5.1.1
+psycopg2-binary==2.9.10

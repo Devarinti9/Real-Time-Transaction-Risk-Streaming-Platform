@@ -1,0 +1,15 @@
+# Documentation Index
+
+- [Architecture](architecture.md)
+- [Data Contracts](data-contracts.md)
+- [CDC Design](cdc-design.md)
+- [Flink Risk Job](flink-risk-job.md)
+- [API Reference](api-reference.md)
+- [Security and Threat Model](security-and-threat-model.md)
+- [Service-Level Objectives](slos.md)
+- [Runbook](runbook.md)
+- [Failure Scenarios](failure-scenarios.md)
+- [Capacity Planning](capacity-planning.md)
+- [Operations Checklist](operations-checklist.md)
+- [ADR-001: Dual Runtime Modes](decisions/ADR-001-dual-runtime-modes.md)
+- [ADR-002: Outbox and CDC](decisions/ADR-002-outbox-and-cdc.md)

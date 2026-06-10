@@ -1,0 +1,16 @@
+CREATE TABLE IF NOT EXISTS transactions (
+  id BIGSERIAL PRIMARY KEY,
+  external_id VARCHAR(120) UNIQUE NOT NULL,
+  account_id VARCHAR(120) NOT NULL,
+  amount NUMERIC(18,2) NOT NULL,
+  currency VARCHAR(10) NOT NULL,
+  merchant_id VARCHAR(120) NOT NULL,
+  merchant_category VARCHAR(120) NOT NULL,
+  country VARCHAR(8) NOT NULL,
+  device_id VARCHAR(120) NOT NULL,
+  ip_country VARCHAR(8) NOT NULL,
+  channel VARCHAR(32) NOT NULL,
+  event_time TIMESTAMPTZ NOT NULL,
+  received_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+ALTER TABLE transactions REPLICA IDENTITY FULL;

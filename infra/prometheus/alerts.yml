@@ -1,0 +1,17 @@
+groups:
+  - name: risk-platform
+    rules:
+      - alert: HighRiskCaseCreationRate
+        expr: rate(risk_cases_created_total[5m]) > 2
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: Elevated risk-case creation rate
+      - alert: SlowTransactionIngestion
+        expr: rate(risk_ingestion_latency_seconds_sum[5m]) / rate(risk_ingestion_latency_seconds_count[5m]) > 0.5
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: Ingestion latency is above target

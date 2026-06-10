@@ -1,0 +1,9 @@
+{
+  "title":"Real-Time Transaction Risk Platform",
+  "schemaVersion":39,
+  "panels":[
+    {"type":"stat","title":"Transactions Ingested","targets":[{"expr":"risk_transactions_ingested_total"}]},
+    {"type":"stat","title":"Risk Cases Created","targets":[{"expr":"risk_cases_created_total"}]},
+    {"type":"timeseries","title":"Ingestion Latency","targets":[{"expr":"rate(risk_ingestion_latency_seconds_sum[5m]) / rate(risk_ingestion_latency_seconds_count[5m])"}]}
+  ]
+}

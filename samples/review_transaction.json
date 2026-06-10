@@ -1,0 +1,13 @@
+{
+  "external_id":"txn-demo-review-9001",
+  "account_id":"acct-demo-review",
+  "amount":7250.0,
+  "currency":"USD",
+  "merchant_id":"merchant-electronics-1",
+  "merchant_category":"electronics",
+  "country":"US",
+  "device_id":"device-new-9001",
+  "ip_country":"RU",
+  "channel":"web",
+  "event_time":"2026-06-09T16:20:00Z"
+}
